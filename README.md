@@ -1,8 +1,5 @@
-# Nexorium — Goal Setting & Tracking Portal
+# Hyper Management Tool (HMT-360)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-> **AtomQuest Hackathon 1.0** — In-House Employee Performance Management System
 
 ## Architecture
 
